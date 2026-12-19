@@ -93,7 +93,8 @@ python-oop-practice/
 ├── banking_system.py
 ├── library_system.py
 ├── shopping_cart.py
-├──employee_salary_calculator.py
+├── employee_salary_calculator.py
+├── inventory_management.py
 ├── README.md
 └── .gitignore
 
