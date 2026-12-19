@@ -4,17 +4,25 @@ A hands-on Python learning repository dedicated to mastering **Object-Oriented P
 
 The goal is to move beyond basic syntax and develop a deeper understanding of how Python programs are designed, structured, and maintained using objects, classes, and reusable components.
 
-Currently, the first two questions are implemented. The remaining questions will be added progressively as I work through the roadmap, explore new concepts, and improve my solutions.
+Currently, the first **five questions are completed**. The next five challenges are planned, and the remaining questions will be added progressively as I explore new concepts and improve my solutions.
 
 ---
 
-## Current Progress (2 / 30 Completed)
+## Current Progress (5 / 30 Completed)
 
 | # | Question / Module | Status | Focus |
 |---|---|---|---|
-| **01** | `banking_system.py` | <badge color="success">Completed</badge> | Classes, accounts, balances, transactions, and validation |
-| **02** | `library_system.py` | <badge color="success">Completed</badge> | Objects, catalog management, borrowing, returns, and relationships |
-| **03–30** | Upcoming OOP Challenges | <badge color="warning">Planned</badge> | Progressive practice across Python OOP concepts |
+| **01** | `banking_system.py` | ✅ Completed | Classes, accounts, balances, transactions, and validation |
+| **02** | `library_system.py` | ✅ Completed | Objects, catalog management, borrowing, returns, and relationships |
+| **03** | `employee_salary_calculator.py` | ✅ Completed | Classes, employee data, salary calculations, and methods |
+| **04** | `shopping_cart.py` | ✅ Completed | Object interaction, product management, quantities, stock, and calculations |
+| **05** | `inventory_management.py` | ✅ Completed | Inventory records, product management, stock updates, and validation |
+| **06** | Student Management System | 📋 Planned | Managing multiple objects, searching, updating, and deleting records |
+| **07** | School Staff Management System | 📋 Planned | Inheritance, parent and child classes, `super()`, and method overriding |
+| **08** | Shape Calculator | 📋 Planned | Polymorphism, method overriding, and common interfaces |
+| **09** | Smart Home Simulation | 📋 Planned | Composition, object relationships, and interacting classes |
+| **10** | Task Management Application | 📋 Planned | Encapsulation, object relationships, and multi-class application design |
+| **11–30** | Upcoming OOP Challenges | 🔜 Upcoming | Advanced Python OOP concepts and practical applications |
 
 ---
 
@@ -36,31 +44,43 @@ The learning process focuses on:
 ## 30-Question Learning Roadmap
 
 ### 01. Foundation & Object Modeling (01–06)
-Focus: Understanding classes, objects, constructors, attributes, and methods.
 
-- **01:** Banking System (`banking_system.py`) <badge color="success">Completed</badge>
-- **02:** Library Management System (`library_system.py`) <badge color="success">Completed</badge>
-- **03–06:** Upcoming Challenges
+Focus: Understanding classes, objects, constructors, attributes, methods, and managing collections of objects.
 
-### 02. Encapsulation & Data Management (07–12)
-Focus: Properties, validation, controlled state changes, and object representation.
+- **01:** Banking System (`banking_system.py`) ✅
+- **02:** Library Management System (`library_system.py`) ✅
+- **03:** Employee Salary Calculator (`employee_salary_calculator.py`) ✅
+- **04:** Shopping Cart (`shopping_cart.py`) ✅
+- **05:** Inventory Management (`inventory_management.py`) ✅
+- **06:** Student Management System 📋
 
-- **07–12:** Upcoming Challenges
+### 02. Inheritance & Polymorphism (07–12)
 
-### 03. Inheritance & Polymorphism (13–18)
-Focus: Inheritance, method overriding, `super()`, polymorphism, and code reuse.
+Focus: Inheritance, parent and child classes, method overriding, `super()`, polymorphism, and code reuse.
+
+- **07:** School Staff Management System 📋
+- **08:** Shape Calculator 📋
+- **09–12:** Upcoming Challenges
+
+### 03. Encapsulation & Data Management (13–18)
+
+Focus: Data protection, properties, validation, controlled state changes, and maintaining consistent object behavior.
 
 - **13–18:** Upcoming Challenges
 
 ### 04. Abstraction & Advanced OOP (19–24)
-Focus: Abstract classes, composition, special methods, and more advanced Python features.
+
+Focus: Abstract classes, composition, special methods, class methods, static methods, and more advanced Python features.
 
 - **19–24:** Upcoming Challenges
 
 ### 05. Design & Practical Applications (25–30)
-Focus: Applying OOP principles to larger systems, managing object relationships, and writing maintainable code.
+
+Focus: Applying OOP principles to larger systems, managing object relationships, and writing maintainable applications.
 
 - **25–30:** Upcoming Challenges
+
+**Note:** The roadmap is progressive rather than strictly isolated. Some exercises may combine concepts from multiple learning stages.
 
 ---
 
@@ -92,6 +112,15 @@ python-oop-practice/
 │
 ├── banking_system.py
 ├── library_system.py
+├── employee_salary_calculator.py
+├── shopping_cart.py
+├── inventory_management.py
+│
+├── student_management.py
+├── school_staff.py                # Planned
+├── shape_calculator.py            # Planned
+├── smart_home.py                  # Planned
+├── task_manager.py                # Planned
 │
 ├── README.md
 └── .gitignore
