@@ -1,84 +1,84 @@
 # python-oop-practice
 
-A comprehensive, hands-on Python study repository featuring **30 Object-Oriented Programming (OOP) practice questions** designed to build real intuition—from core class syntax and encapsulation to dunder methods, modern Python features, design patterns, and small end-to-end systems.
+A big, hands-on Python study repository built around **30 Object-Oriented Programming (OOP) practice questions**. The first two problems are already in place, and the remaining 28 slots are set up to be filled in iteratively as each solution and prompt is added.
 
-Whether you are sharpening fundamentals for coursework, brushing up for technical interviews, or building cleaner architecture habits for larger Python projects, this repo treats OOP as a design tool rather than a checklist of textbook buzzwords.
+Whether you are building stronger design instincts for coursework, practicing system modeling for interviews, or turning small scripts into cleaner Python code, this repo treats OOP as a way to structure state, contracts, and behavior—not just a checklist of syntax.
+
+---
+
+## Current Progress (2 / 30 Added)
+
+| # | Question / Module | Status | Focus |
+|---|---|---|---|
+| **01** | `banking_system.py` | Added | Accounts, balances, transactions, and state invariants |
+| **02** | `library_system.py` | Added | Catalog items, borrowing rules, availability, and domain relationships |
+| **03–30** | Upcoming OOP Questions | Planned / Updating | Remaining 28 prompts to be added progressively |
 
 ---
 
 ## What This Repo Is About
 
-Most OOP exercises stop at shallow `Animal` and `Dog` demos. **python-oop-practice** focuses on **30 practical prompts** that force you to think about:
+Instead of stopping at one-line toy classes, **python-oop-practice** scales across **30 OOP challenges** that test how well your code handles real rules and edge cases:
 
-- State ownership and mutability (`__init__`, instance vs. class attributes, `self`)
-- Method boundaries (instance methods, `@classmethod` factories, `@staticmethod` helpers)
-- Data protection and invariants (`@property`, validation, controlled updates)
-- Code reuse without bloat (single/multiple inheritance, `super()`, MRO, composition, mixins)
-- Contracts and flexibility (duck typing, `abc`, `Protocol`, polymorphism)
-- Pythonic ergonomics (`__repr__`, `__str__`, `__eq__`, operator overloading, context managers)
-- Modern Python OOP (`dataclasses`, `slots`, `Enum`, typing)
-- Applied design (small CLI models, state tracking, registries, strategies, refactoring)
+- **Core modeling & state:** Constructors, instance vs. class attributes, controlled updates, and invariants
+- **Encapsulation & ergonomics:** Properties, validation, `__repr__` / `__str__`, equality, ordering, and operators
+- **Reuse & boundaries:** Inheritance, `super()`, MRO, composition, mixins, abstract base classes, and protocols
+- **Modern Python features:** `dataclasses`, slots, enums, exceptions, and clean typing
+- **Applied mini-systems:** Registries, strategies, state machines, undoable actions, and multi-entity workflows
 
 ---
 
-## The 30 OOP Questions Roadmap
+## 30-Question Roadmap
 
-### Tier 1: Foundations & State (Q01–Q05)
-1. **Q01 — Entity Modeling:** Design a `Book` or `Product` class with validated defaults and clean string output.
-2. **Q02 — Shared vs. Instance State:** Track total created objects and per-instance metadata without cross-contamination.
-3. **Q03 — Alternative Constructors:** Build `@classmethod` parsers (e.g., from CSV strings, dicts, or JSON payloads).
-4. **Q04 — Pure Helpers:** Separate stateless formatting or validation logic using `@staticmethod`.
-5. **Q05 — Guarded Attributes:** Convert public fields into `@property` getters/setters that reject invalid states.
+### Foundation & Domain Modeling (01–06)
+1. **01 — Banking System (`banking_system.py`)** *(Added)*: Model accounts, deposits, withdrawals, transfers, and balance guards.
+2. **02 — Library System (`library_system.py`)** *(Added)*: Model books/items, members, checkouts, returns, and loan constraints.
+3. **03 — Upcoming:** To be updated.
+4. **04 — Upcoming:** To be updated.
+5. **05 — Upcoming:** To be updated.
+6. **06 — Upcoming:** To be updated.
 
-### Tier 2: Equality, Ordering & Data Model (Q06–Q11)
-6. **Q06 — Debugging vs. Display:** Implement distinct `__repr__` (unambiguous) and `__str__` (user-facing) representations.
-7. **Q07 — Value Equality:** Define `__eq__` and understand when `__hash__` must also be implemented or disabled.
-8. **Q08 — Rich Comparisons:** Support sorting (`__lt__`, `functools.total_ordering`) for domain objects like tasks or versions.
-9. **Q09 — Arithmetic Overloading:** Implement vector, money, or matrix-like `+`, `-`, and `*` operations safely.
-10. **Q10 — Container Behavior:** Support `len()`, indexing (`__getitem__`), membership (`__contains__`), and iteration.
-11. **Q11 — Callable Objects:** Use `__call__` to build configurable evaluators, filters, or retry policies.
+### Data Model, Equality & Controls (07–12)
+7. **07 — Upcoming:** To be updated.
+8. **08 — Upcoming:** To be updated.
+9. **09 — Upcoming:** To be updated.
+10. **10 — Upcoming:** To be updated.
+11. **11 — Upcoming:** To be updated.
+12. **12 — Upcoming:** To be updated.
 
-### Tier 3: Inheritance, MRO & Composition (Q12–Q18)
-12. **Q12 — Cooperative `super()`:** Wire multi-level inheritance chains so initialization never skips a base class.
-13. **Q13 — Diamond & MRO:** Inspect and predict method resolution order using `__mro__` and `mro()`.
-14. **Q14 — Composition Over Inheritance:** Replace a rigid subclass hierarchy with composed components (e.g., auth, storage, logger).
-15. **Q15 — Mixins:** Add reusable capabilities (serialization, timestamps, audit hooks) cleanly.
-16. **Q16 — Template Method:** Lock an execution skeleton in a base class while letting subclasses customize specific steps.
-17. **Q17 — Hook & Override Discipline:** Prevent accidental regressions when overriding methods that maintain invariants.
-18. **Q18 — Legacy Refactoring:** Take a tangled inheritance tree and refactor it into smaller, composable units.
+### Inheritance, Composition & Contracts (13–18)
+13. **13 — Upcoming:** To be updated.
+14. **14 — Upcoming:** To be updated.
+15. **15 — Upcoming:** To be updated.
+16. **16 — Upcoming:** To be updated.
+17. **17 — Upcoming:** To be updated.
+18. **18 — Upcoming:** To be updated.
 
-### Tier 4: Abstraction, Polymorphism & Modern Python (Q19–Q24)
-19. **Q19 — Abstract Base Classes:** Enforce required interfaces with `abc.ABC` and `@abstractmethod`.
-20. **Q20 — Structural Subtyping:** Use `typing.Protocol` for duck-typed plugins without forcing inheritance.
-21. **Q21 — Context Managers:** Implement `__enter__` and `__exit__` (and compare with `@contextlib.contextmanager`) for cleanup guarantees.
-22. **Q22 — Dataclasses in Action:** Refactor boilerplate classes into `@dataclass`, using `field(default_factory=...)` and `frozen=True`.
-23. **Q23 — Memory & Slots:** Compare standard `__dict__` instances against `__slots__` / `slots=True` for high-volume objects.
-24. **Q24 — Domain Enums:** Replace magic strings/ints with `Enum`, `IntEnum`, or `StrEnum` plus behavior methods.
+### Modern Python & Resource Lifecycles (19–24)
+19. **19 — Upcoming:** To be updated.
+20. **20 — Upcoming:** To be updated.
+21. **21 — Upcoming:** To be updated.
+22. **22 — Upcoming:** To be updated.
+23. **23 — Upcoming:** To be updated.
+24. **24 — Upcoming:** To be updated.
 
-### Tier 5: Applied Design & Mini-Systems (Q25–Q30)
-25. **Q25 — Strategy Pattern:** Swap pricing, routing, or compression algorithms at runtime.
-26. **Q26 — Factory & Registry:** Register and instantiate handlers dynamically by key or config.
-27. **Q27 — Observer / Event Bus:** Decouple publishers from subscribers with clean event dispatch.
-28. **Q28 — State Machine:** Model lifecycle transitions (e.g., draft, review, published, archived) with invalid-transition guards.
-29. **Q29 — Undo / Command Stack:** Record reversible operations with history replay and rollback.
-30. **Q30 — Capstone Domain Model:** Combine encapsulation, protocols, exceptions, and serialization into a cohesive mini-system (e.g., inventory, ledger, or task engine).
+### Patterns & Mini-Systems (25–30)
+25. **25 — Upcoming:** To be updated.
+26. **26 — Upcoming:** To be updated.
+27. **27 — Upcoming:** To be updated.
+28. **28 — Upcoming:** To be updated.
+29. **29 — Upcoming:** To be updated.
+30. **30 — Upcoming:** To be updated.
 
 ---
 
-## How to Use This Repo
+## How This Repo Evolves
 
-- **Solve before peeking:** Attempt each of the 30 questions from scratch first, then compare trade-offs.
-- **Write tests for edge cases:** Verify negative values, empty collections, immutability, and invalid state transitions.
-- **Track mastery:** Mark each question as *Drafted*, *Tested*, or *Refactored* as your design instincts mature.
-- **Keep diffs focused:** One concept or improvement per commit so your learning history stays readable.
+- **Living question bank:** Start with `banking_system.py` and `library_system.py`, then replace the `03–30` placeholders as new prompts land.
+- **Test-first mindset:** Stress-test invalid inputs, duplicate actions, permissions, and boundary states before moving on.
+- **Iterative refinement:** Revisit earlier solutions after learning new Python idioms to tighten APIs and separate concerns.
+- **Commit-driven log:** Keep updates scoped per question so the history clearly shows each system being added.
 
-## Design Principles Followed Here
+## Notes & Contributions
 
-- **Explicit invariants:** Invalid objects should fail fast rather than silently corrupting downstream logic.
-- **Shallow hierarchies:** Prefer composition and protocols over deep, fragile inheritance trees.
-- **Readable contracts:** Favor clear types, concise docstrings, and predictable side effects.
-- **Honest trade-offs:** Note where plain functions or modules beat classes—good OOP also knows when *not* to use a class.
-
-## Contributing & Feedback
-
-This is a personal practice repository, and improvements are always welcome. If you have sharper problem prompts, tricky edge cases, or cleaner Pythonic idioms for any of the 30 questions, feel free to open an issue or submit a pull request.
+This is an active personal OOP practice repository—questions `03` through `30` will continue to be updated over time. Suggestions for sharper edge cases, cleaner abstractions, or Pythonic refactors are always welcome via issues or pull requests.
