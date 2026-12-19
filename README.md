@@ -1,14 +1,14 @@
 # python-oop-practice 🐍
 
-A hands-on Python learning repository dedicated to mastering **Object-Oriented Programming (OOP)** through 30 progressively structured practice questions and practical projects.
+A hands-on Python learning repository dedicated to strengthening my understanding of **Object-Oriented Programming (OOP)** through 10 practical exercises and mini-projects.
 
 The goal is to move beyond basic syntax and develop a deeper understanding of how Python programs are designed, structured, and maintained using objects, classes, and reusable components.
 
-Currently, the first **five questions are completed**. The next five challenges are planned, and the remaining questions will be added progressively as I explore new concepts and improve my solutions.
+**All 10 exercises have been completed!** This repository represents my practical learning journey through Python OOP, from fundamental concepts to inheritance, polymorphism, encapsulation, composition, and multi-class application design.
 
 ---
 
-## Current Progress (5 / 30 Completed)
+## Current Progress (10 / 10 Completed)
 
 | # | Question / Module | Status | Focus |
 |---|---|---|---|
@@ -17,31 +17,32 @@ Currently, the first **five questions are completed**. The next five challenges 
 | **03** | `employee_salary_calculator.py` | ✅ Completed | Classes, employee data, salary calculations, and methods |
 | **04** | `shopping_cart.py` | ✅ Completed | Object interaction, product management, quantities, stock, and calculations |
 | **05** | `inventory_management.py` | ✅ Completed | Inventory records, product management, stock updates, and validation |
-| **06** | Student Management System | 📋 Planned | Managing multiple objects, searching, updating, and deleting records |
-| **07** | School Staff Management System | 📋 Planned | Inheritance, parent and child classes, `super()`, and method overriding |
-| **08** | Shape Calculator | 📋 Planned | Polymorphism, method overriding, and common interfaces |
-| **09** | Smart Home Simulation | 📋 Planned | Composition, object relationships, and interacting classes |
-| **10** | Task Management Application | 📋 Planned | Encapsulation, object relationships, and multi-class application design |
-| **11–30** | Upcoming OOP Challenges | 🔜 Upcoming | Advanced Python OOP concepts and practical applications |
+| **06** | `student_management.py` | ✅ Completed | Managing multiple objects, searching, updating, and deleting records |
+| **07** | `school_staff.py` | ✅ Completed | Inheritance, parent and child classes, `super()`, and method overriding |
+| **08** | `shape_calculator.py` | ✅ Completed | Polymorphism, method overriding, and common interfaces |
+| **09** | `smart_home.py` | ✅ Completed | Composition, object relationships, and interacting classes |
+| **10** | `task_manager.py` | ✅ Completed | Encapsulation, object relationships, and multi-class application design |
+
+<badge color="success">10/10 Exercises Completed</badge>
 
 ---
 
 ## What This Repository Covers
 
-This repository is designed to build a strong foundation in OOP while gradually introducing more advanced Python concepts.
+This repository focuses on building a practical foundation in OOP while gradually introducing more advanced Python concepts.
 
-The learning process focuses on:
+The exercises cover:
 
 - **Core OOP Fundamentals:** Classes, objects, constructors, `self`, attributes, and methods.
-- **Encapsulation & Data Management:** Properties, controlled access, validation, and maintaining consistent object state.
+- **Encapsulation & Data Management:** Controlled access, validation, and maintaining consistent object state.
 - **Inheritance & Polymorphism:** Code reuse, method overriding, `super()`, and flexible object behavior.
-- **Abstraction & Composition:** Abstract classes, interfaces, object relationships, and modular design.
-- **Python Special Features:** Magic methods, class methods, static methods, properties, and operator overloading.
+- **Abstraction & Composition:** Abstract concepts, object relationships, and modular design.
+- **Python Special Features:** Exploring reusable methods, properties, and object-oriented Python features.
 - **Practical System Design:** Modeling real-world entities, handling business rules, and building multi-class applications.
 
 ---
 
-## 30-Question Learning Roadmap
+## 10-Question Learning Roadmap
 
 ### 01. Foundation & Object Modeling (01–06)
 
@@ -52,45 +53,31 @@ Focus: Understanding classes, objects, constructors, attributes, methods, and ma
 - **03:** Employee Salary Calculator (`employee_salary_calculator.py`) ✅
 - **04:** Shopping Cart (`shopping_cart.py`) ✅
 - **05:** Inventory Management (`inventory_management.py`) ✅
-- **06:** Student Management System 📋
+- **06:** Student Management System (`student_management.py`) ✅
 
-### 02. Inheritance & Polymorphism (07–12)
+### 02. Inheritance & Polymorphism (07–08)
 
 Focus: Inheritance, parent and child classes, method overriding, `super()`, polymorphism, and code reuse.
 
-- **07:** School Staff Management System 📋
-- **08:** Shape Calculator 📋
-- **09–12:** Upcoming Challenges
+- **07:** School Staff Management System (`school_staff.py`) ✅
+- **08:** Shape Calculator (`shape_calculator.py`) ✅
 
-### 03. Encapsulation & Data Management (13–18)
+### 03. Composition & Practical Application Design (09–10)
 
-Focus: Data protection, properties, validation, controlled state changes, and maintaining consistent object behavior.
+Focus: Composition, encapsulation, object relationships, and designing applications with multiple interacting classes.
 
-- **13–18:** Upcoming Challenges
-
-### 04. Abstraction & Advanced OOP (19–24)
-
-Focus: Abstract classes, composition, special methods, class methods, static methods, and more advanced Python features.
-
-- **19–24:** Upcoming Challenges
-
-### 05. Design & Practical Applications (25–30)
-
-Focus: Applying OOP principles to larger systems, managing object relationships, and writing maintainable applications.
-
-- **25–30:** Upcoming Challenges
-
-**Note:** The roadmap is progressive rather than strictly isolated. Some exercises may combine concepts from multiple learning stages.
+- **09:** Smart Home Simulation (`smart_home.py`) ✅
+- **10:** Task Management Application (`task_manager.py`) ✅
 
 ---
 
-## How This Repository Evolves
+## How This Repository Was Built
 
-- **Progressive Learning:** Each question will introduce or strengthen specific OOP concepts.
-- **Hands-on Implementation:** Every challenge will involve writing and testing actual Python code.
-- **Edge Case Testing:** Solutions will be tested against invalid inputs, unexpected states, and boundary conditions.
-- **Continuous Improvement:** Earlier solutions may be revisited and refactored as my understanding improves.
-- **GitHub Version History:** Regular commits will document the development of each question and project.
+- **Progressive Learning:** Each exercise introduced or strengthened specific OOP concepts.
+- **Hands-on Implementation:** Every challenge involved writing and testing actual Python code.
+- **Edge Case Testing:** Solutions were developed with attention to invalid inputs, unexpected states, and boundary conditions.
+- **Continuous Improvement:** Earlier solutions can be revisited and refactored as my understanding improves.
+- **GitHub Version History:** Commits document the development and progression of the exercises.
 
 ---
 
@@ -117,29 +104,29 @@ python-oop-practice/
 ├── inventory_management.py
 │
 ├── student_management.py
-├── school_staff.py    
+├── school_staff.py
 ├── shape_calculator.py
-├── smart_home.py      
-├── task_manager.py    
+├── smart_home.py
+├── task_manager.py
 │
 ├── README.md
 └── .gitignore
 ```
 
-*The structure will expand as new questions, exercises, and projects are added.*
-
 ---
 
-## Learning Goals
+## Learning Outcomes
 
-By completing this repository, I aim to:
+Through completing these 10 exercises, I worked towards:
 
-- Build a strong understanding of Python OOP.
-- Develop better programming logic and problem-solving skills.
-- Write clean, reusable, and maintainable code.
-- Understand how to model real-world systems using OOP.
-- Gain confidence in designing multi-class applications.
-- Establish a solid foundation for advanced Python and AI/Data Science development.
+- Developing a stronger understanding of Python OOP.
+- Improving programming logic and problem-solving skills.
+- Writing cleaner, reusable, and maintainable code.
+- Learning how to model real-world systems using OOP.
+- Understanding how multiple classes and objects interact.
+- Applying encapsulation, inheritance, polymorphism, and composition.
+- Building a foundation for more advanced Python development.
+- Preparing for larger projects in Artificial Intelligence and Data Science.
 
 ---
 
@@ -156,4 +143,6 @@ Currently strengthening my programming fundamentals and exploring Python, softwa
 
 ---
 
-⭐ This repository is a work in progress. Every question is an opportunity to understand not just how OOP works, but why and when it should be used.
+⭐ **10 exercises. Practical implementation. A stronger foundation in Python OOP.**
+
+This repository represents an important milestone in my programming journey. Completing these exercises is not the end of learning OOP, but a foundation for applying these concepts to larger software projects and real-world engineering problems.
