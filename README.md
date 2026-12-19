@@ -1,84 +1,130 @@
-# python-oop-practice
+# python-oop-practice 🐍
 
-A big, hands-on Python study repository built around **30 Object-Oriented Programming (OOP) practice questions**. The first two problems are already in place, and the remaining 28 slots are set up to be filled in iteratively as each solution and prompt is added.
+A hands-on Python learning repository dedicated to mastering **Object-Oriented Programming (OOP)** through 30 progressively structured practice questions and practical projects.
 
-Whether you are building stronger design instincts for coursework, practicing system modeling for interviews, or turning small scripts into cleaner Python code, this repo treats OOP as a way to structure state, contracts, and behavior—not just a checklist of syntax.
+The goal is to move beyond basic syntax and develop a deeper understanding of how Python programs are designed, structured, and maintained using objects, classes, and reusable components.
+
+Currently, the first two questions are implemented. The remaining questions will be added progressively as I work through the roadmap, explore new concepts, and improve my solutions.
 
 ---
 
-## Current Progress (2 / 30 Added)
+## Current Progress (2 / 30 Completed)
 
 | # | Question / Module | Status | Focus |
 |---|---|---|---|
-| **01** | `banking_system.py` | Added | Accounts, balances, transactions, and state invariants |
-| **02** | `library_system.py` | Added | Catalog items, borrowing rules, availability, and domain relationships |
-| **03–30** | Upcoming OOP Questions | Planned / Updating | Remaining 28 prompts to be added progressively |
+| **01** | `banking_system.py` | <badge color="success">Completed</badge> | Classes, accounts, balances, transactions, and validation |
+| **02** | `library_system.py` | <badge color="success">Completed</badge> | Objects, catalog management, borrowing, returns, and relationships |
+| **03–30** | Upcoming OOP Challenges | <badge color="warning">Planned</badge> | Progressive practice across Python OOP concepts |
 
 ---
 
-## What This Repo Is About
+## What This Repository Covers
 
-Instead of stopping at one-line toy classes, **python-oop-practice** scales across **30 OOP challenges** that test how well your code handles real rules and edge cases:
+This repository is designed to build a strong foundation in OOP while gradually introducing more advanced Python concepts.
 
-- **Core modeling & state:** Constructors, instance vs. class attributes, controlled updates, and invariants
-- **Encapsulation & ergonomics:** Properties, validation, `__repr__` / `__str__`, equality, ordering, and operators
-- **Reuse & boundaries:** Inheritance, `super()`, MRO, composition, mixins, abstract base classes, and protocols
-- **Modern Python features:** `dataclasses`, slots, enums, exceptions, and clean typing
-- **Applied mini-systems:** Registries, strategies, state machines, undoable actions, and multi-entity workflows
+The learning process focuses on:
 
----
-
-## 30-Question Roadmap
-
-### Foundation & Domain Modeling (01–06)
-1. **01 — Banking System (`banking_system.py`)** *(Added)*: Model accounts, deposits, withdrawals, transfers, and balance guards.
-2. **02 — Library System (`library_system.py`)** *(Added)*: Model books/items, members, checkouts, returns, and loan constraints.
-3. **03 — Upcoming:** To be updated.
-4. **04 — Upcoming:** To be updated.
-5. **05 — Upcoming:** To be updated.
-6. **06 — Upcoming:** To be updated.
-
-### Data Model, Equality & Controls (07–12)
-7. **07 — Upcoming:** To be updated.
-8. **08 — Upcoming:** To be updated.
-9. **09 — Upcoming:** To be updated.
-10. **10 — Upcoming:** To be updated.
-11. **11 — Upcoming:** To be updated.
-12. **12 — Upcoming:** To be updated.
-
-### Inheritance, Composition & Contracts (13–18)
-13. **13 — Upcoming:** To be updated.
-14. **14 — Upcoming:** To be updated.
-15. **15 — Upcoming:** To be updated.
-16. **16 — Upcoming:** To be updated.
-17. **17 — Upcoming:** To be updated.
-18. **18 — Upcoming:** To be updated.
-
-### Modern Python & Resource Lifecycles (19–24)
-19. **19 — Upcoming:** To be updated.
-20. **20 — Upcoming:** To be updated.
-21. **21 — Upcoming:** To be updated.
-22. **22 — Upcoming:** To be updated.
-23. **23 — Upcoming:** To be updated.
-24. **24 — Upcoming:** To be updated.
-
-### Patterns & Mini-Systems (25–30)
-25. **25 — Upcoming:** To be updated.
-26. **26 — Upcoming:** To be updated.
-27. **27 — Upcoming:** To be updated.
-28. **28 — Upcoming:** To be updated.
-29. **29 — Upcoming:** To be updated.
-30. **30 — Upcoming:** To be updated.
+- **Core OOP Fundamentals:** Classes, objects, constructors, `self`, attributes, and methods.
+- **Encapsulation & Data Management:** Properties, controlled access, validation, and maintaining consistent object state.
+- **Inheritance & Polymorphism:** Code reuse, method overriding, `super()`, and flexible object behavior.
+- **Abstraction & Composition:** Abstract classes, interfaces, object relationships, and modular design.
+- **Python Special Features:** Magic methods, class methods, static methods, properties, and operator overloading.
+- **Practical System Design:** Modeling real-world entities, handling business rules, and building multi-class applications.
 
 ---
 
-## How This Repo Evolves
+## 30-Question Learning Roadmap
 
-- **Living question bank:** Start with `banking_system.py` and `library_system.py`, then replace the `03–30` placeholders as new prompts land.
-- **Test-first mindset:** Stress-test invalid inputs, duplicate actions, permissions, and boundary states before moving on.
-- **Iterative refinement:** Revisit earlier solutions after learning new Python idioms to tighten APIs and separate concerns.
-- **Commit-driven log:** Keep updates scoped per question so the history clearly shows each system being added.
+### 01. Foundation & Object Modeling (01–06)
+Focus: Understanding classes, objects, constructors, attributes, and methods.
 
-## Notes & Contributions
+- **01:** Banking System (`banking_system.py`) <badge color="success">Completed</badge>
+- **02:** Library Management System (`library_system.py`) <badge color="success">Completed</badge>
+- **03–06:** Upcoming Challenges
 
-This is an active personal OOP practice repository—questions `03` through `30` will continue to be updated over time. Suggestions for sharper edge cases, cleaner abstractions, or Pythonic refactors are always welcome via issues or pull requests.
+### 02. Encapsulation & Data Management (07–12)
+Focus: Properties, validation, controlled state changes, and object representation.
+
+- **07–12:** Upcoming Challenges
+
+### 03. Inheritance & Polymorphism (13–18)
+Focus: Inheritance, method overriding, `super()`, polymorphism, and code reuse.
+
+- **13–18:** Upcoming Challenges
+
+### 04. Abstraction & Advanced OOP (19–24)
+Focus: Abstract classes, composition, special methods, and more advanced Python features.
+
+- **19–24:** Upcoming Challenges
+
+### 05. Design & Practical Applications (25–30)
+Focus: Applying OOP principles to larger systems, managing object relationships, and writing maintainable code.
+
+- **25–30:** Upcoming Challenges
+
+---
+
+## How This Repository Evolves
+
+- **Progressive Learning:** Each question will introduce or strengthen specific OOP concepts.
+- **Hands-on Implementation:** Every challenge will involve writing and testing actual Python code.
+- **Edge Case Testing:** Solutions will be tested against invalid inputs, unexpected states, and boundary conditions.
+- **Continuous Improvement:** Earlier solutions may be revisited and refactored as my understanding improves.
+- **GitHub Version History:** Regular commits will document the development of each question and project.
+
+---
+
+## Technologies & Tools
+
+| Technology | Purpose |
+|---|---|
+| Python | Primary programming language |
+| Git | Version control |
+| GitHub | Project hosting and progress tracking |
+| VS Code | Development environment |
+
+---
+
+## Repository Structure
+
+```text
+python-oop-practice/
+│
+├── banking_system.py
+├── library_system.py
+│
+├── README.md
+└── .gitignore
+```
+
+*The structure will expand as new questions, exercises, and projects are added.*
+
+---
+
+## Learning Goals
+
+By completing this repository, I aim to:
+
+- Build a strong understanding of Python OOP.
+- Develop better programming logic and problem-solving skills.
+- Write clean, reusable, and maintainable code.
+- Understand how to model real-world systems using OOP.
+- Gain confidence in designing multi-class applications.
+- Establish a solid foundation for advanced Python and AI/Data Science development.
+
+---
+
+## 👨‍💻 About Me
+
+**Utkarsh Saxena**
+
+B.Tech Student | Data Science & AI
+
+Currently strengthening my programming fundamentals and exploring Python, software development, and Artificial Intelligence.
+
+- **GitHub:** [utkarsh-saxena-in](https://github.com/utkarsh-saxena-in)
+- **LinkedIn:** [Utkarsh Saxena](https://www.linkedin.com/in/utkarsh-saxena-in/)
+
+---
+
+⭐ This repository is a work in progress. Every question is an opportunity to understand not just how OOP works, but why and when it should be used.
