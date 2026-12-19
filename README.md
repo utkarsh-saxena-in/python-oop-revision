@@ -117,10 +117,10 @@ python-oop-practice/
 ├── inventory_management.py
 │
 ├── student_management.py
-├── school_staff.py                # Planned
-├── shape_calculator.py            # Planned
-├── smart_home.py                  # Planned
-├── task_manager.py                # Planned
+├── school_staff.py    
+├── shape_calculator.py
+├── smart_home.py      
+├── task_manager.py    
 │
 ├── README.md
 └── .gitignore
