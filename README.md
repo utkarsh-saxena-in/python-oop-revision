@@ -92,9 +92,11 @@ python-oop-practice/
 │
 ├── banking_system.py
 ├── library_system.py
-│
+├── shopping_cart.py
+├──employee_salary_calculator.py
 ├── README.md
 └── .gitignore
+
 ```
 
 *The structure will expand as new questions, exercises, and projects are added.*
